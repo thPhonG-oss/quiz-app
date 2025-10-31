@@ -5,7 +5,7 @@ const Result = ({ score, totalQuestionNum, restartQuiz, rewatchQuiz }) => {
     <div className="container">
       <h2>Result</h2>
       <p className="result">
-        Ban tra loi dung {score}/{totalQuestionNum}
+        Your true answer is {score}/{totalQuestionNum}
       </p>
       <div className="resultButtonsContainer">
         <button className="result-button" onClick={rewatchQuiz}>
